@@ -1,0 +1,78 @@
+{
+    "variant": "D",
+    "analysis_type": "Top 10 Students by Exam Score",
+    "total_records_evaluated": 10000,
+    "students_with_high_gpa_count": 6623,
+    "top_students": [
+        {
+            "student_id": "S00001",
+            "country": "Germany",
+            "major": "Law",
+            "exam_score": 100.0,
+            "GPA": 3.81
+        },
+        {
+            "student_id": "S00002",
+            "country": "USA",
+            "major": "Economics",
+            "exam_score": 100.0,
+            "GPA": 3.46
+        },
+        {
+            "student_id": "S00003",
+            "country": "Canada",
+            "major": "Medicine",
+            "exam_score": 100.0,
+            "GPA": 4.0
+        },
+        {
+            "student_id": "S00004",
+            "country": "Australia",
+            "major": "Physics",
+            "exam_score": 100.0,
+            "GPA": 3.77
+        },
+        {
+            "student_id": "S00005",
+            "country": "Australia",
+            "major": "Medicine",
+            "exam_score": 100.0,
+            "GPA": 4.0
+        },
+        {
+            "student_id": "S00007",
+            "country": "Netherlands",
+            "major": "Economics",
+            "exam_score": 100.0,
+            "GPA": 4.0
+        },
+        {
+            "student_id": "S00008",
+            "country": "Netherlands",
+            "major": "Law",
+            "exam_score": 100.0,
+            "GPA": 3.5
+        },
+        {
+            "student_id": "S00009",
+            "country": "Japan",
+            "major": "Biology",
+            "exam_score": 100.0,
+            "GPA": 3.72
+        },
+        {
+            "student_id": "S00011",
+            "country": "Brazil",
+            "major": "Biology",
+            "exam_score": 100.0,
+            "GPA": 3.24
+        },
+        {
+            "student_id": "S00013",
+            "country": "France",
+            "major": "Physics",
+            "exam_score": 100.0,
+            "GPA": 3.51
+        }
+    ]
+}

@@ -4,13 +4,13 @@ subtotal = 0.0
 items_count = 0
 
 while True:
-    item = input("Enter item name (or 'done' to finish): ")
-    if item.lower() == "done":
-        break
+   item = input("Enter item or (done to exit): )")
+   if item.lower() == "done":
+       break
 
-    price = float(input("Enter price: "))
-    subtotal += price
-    items_count += 1
+   price = float(input("Enter price: "))
+   subtotal += price
+   items_count += 1
 
 print(f"\nCustomer: {customer_name.upper()}")
 print(f"Items: {items_count}")
